@@ -1,0 +1,9 @@
+.env
+.envrc
+/temp/*
+
+id_rsa
+id_rsa.pub
+terraform.*
+.terraform.*
+.terraform*
